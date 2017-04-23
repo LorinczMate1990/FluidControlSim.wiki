@@ -7,3 +7,5 @@ It contains a small core library which imitates the behavior of tanks, pipes, va
 This core lib is hidden under an abstract [facade](https://en.wikipedia.org/wiki/Facade_pattern) class which has more descendants providing local and remote control.
 
 In this wiki, users can find the documentations, tutorials and plans for the future.
+
+The program was written in Python 2.7.12 and it can't run with Python 3, yet.

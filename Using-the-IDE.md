@@ -15,4 +15,5 @@ By clicking on it, the fallowing window will appear.
 
 ![Adding new window](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/adding_new_container.png)
 
-The **Max. water level** and **Area** will  
+The **Max. water level** and **Area** will determine the max capacity and shape of the container. The **Baseheight** is currently ignored. 
+If the **Static container** checkbox is set, the fluid level won't modify during simulation automatically. The static containers can act as fluid source or sink. (Of course you can set the fluid level manually during the simulation.) 

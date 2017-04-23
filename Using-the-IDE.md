@@ -11,3 +11,4 @@ On the fallowing picture, you can see the freshly opened client window.
 On the upper part there is a menu bar with all functionalities.
 To start a new model, you have to add firstly a new container by clicking on the "New container" button.
 By clicking on it, the fallowing window will appear.
+![Adding new window](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/adding_new_container.png)

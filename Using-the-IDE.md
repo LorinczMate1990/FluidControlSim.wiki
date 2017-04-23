@@ -15,4 +15,4 @@ By clicking on it, the fallowing window will appear.
 
 ![Adding new window](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/adding_new_container.png)
 
-The *Max. water level* and *Area* will  
+The **Max. water level** and **Area** will  

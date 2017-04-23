@@ -14,3 +14,5 @@ To start a new model, you have to add firstly a new container by clicking on the
 By clicking on it, the fallowing window will appear.
 
 ![Adding new window](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/adding_new_container.png)
+
+The *Max. water level* and *Area* will  

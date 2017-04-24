@@ -19,3 +19,9 @@ The **Max. water level** and **Area** will determine the max capacity and shape 
 If the **Static container** checkbox is set, the fluid level won't modify during simulation automatically. The static containers can act as fluid source or sink. (Of course you can set the fluid level manually during the simulation.) 
 
 After you press the **Save** button, nothing visible will happen, but inside the simulation, the new container is existing. After pressing the button "Refresh", the newly created container will appear on the top left corner. You can move it by the mouse. 
+
+The newly created container is empty but with double click, you can open a window where you can set the fluid level and temperature of the container.
+
+![](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/edit_container.png)
+
+After saving and **refreshing** the simulation, the modified container will appear. On the graphical scene, you can see the water level and the temperature both by text and by shape/color.

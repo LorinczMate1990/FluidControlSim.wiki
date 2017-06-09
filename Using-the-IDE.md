@@ -39,3 +39,4 @@ First, you have to select the two containers you would like to connect by the ne
 After that, you have to specify the properties of this pipe. All of them are in meter. The Length and the Radius is the physical dimensions of the pipe. (The pipe is circular.) The height is the position of the center of the pipe from the floor. 
 The simulation can only work with horizontal pipes. (To model pipes with falling, you have to put a container between two pipes with different height.)
 The fallowing picture shows the meaning of the different parameters. Please keep in mind that **Baseheight** of containers is ignored yet. (It's zero for every container.)
+![](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/explanation_of_properties.png)

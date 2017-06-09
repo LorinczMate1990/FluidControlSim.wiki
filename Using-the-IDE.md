@@ -99,3 +99,15 @@ Pipes are simular to pumps, but they have different pictograph and instead of ma
 </p>
 
 The valve with given permeability will act as a pipe with the same parameters and the same radius.
+
+# Deleting items
+
+You can delete any container by selecting it and clicking on **Delete item** button. For delete an active element, you have to delete one of its endpoints.
+
+# Save and load the scene
+
+With the **Save** button, you can save your current scene in the current folder. The saved scene is stored in a file named _dump.txt_. Currently, you can't rename this file from the IDE. By pressing the **Load** button, the IDE will load the content of the _dump.txt_.
+
+# Logging
+
+Every log appears in the ./logs directory. The log files contain every gathered data with a timestamp, like fluid level, temperature or volume. They are stored in CSV format with header, so you can analyze them with Excel or a custom program.

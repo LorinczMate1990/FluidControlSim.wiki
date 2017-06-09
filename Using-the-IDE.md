@@ -33,11 +33,13 @@ After saving and **refreshing** the simulation, the modified container will appe
 # Adding active elements (pipe, valve, pump)
 
 For testing the active elements, you will need an other container. I put six containers on my simulation scene to demonstrate all active elements.
+
 ![](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/six_container_simulation.png)
 
 ## Adding new pipe
 
 First, click on the **New Pipe** button. The fallowing window will appear:
+
 ![](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/new_pipe.png)
 
 First, you have to select the two containers you would like to connect by the new pipe. For this, just click on the desired containers. (The order is not important in this case.) You will see red frame around the selected containers. After that, click on the Refresh button on the _Adding a new pipe_ window. You will see the IDs of the selected containers appearing after the **From:** and **To:** lines.
@@ -49,6 +51,7 @@ The fallowing picture shows the meaning of the different parameters. Please keep
 ![](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/explanation_of_properties.png)
 
 After you filled every values as you wanted, press the **Save** button! Please keep it in mind that **until a refresh, the simulation scene won't change!**
+
 ![](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/adding_new_pipe.png)
 
 I connected the container 1 and container 3 with the new pipe. Let's test it!

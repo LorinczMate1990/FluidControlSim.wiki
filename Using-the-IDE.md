@@ -39,4 +39,13 @@ First, you have to select the two containers you would like to connect by the ne
 After that, you have to specify the properties of this pipe. All of them are in meter. The Length and the Radius is the physical dimensions of the pipe. (The pipe is circular.) The height is the position of the center of the pipe from the floor. 
 The simulation can only work with horizontal pipes. (To model pipes with falling, you have to put a container between two pipes with different height.)
 The fallowing picture shows the meaning of the different parameters. Please keep in mind that **Baseheight** of containers is ignored yet. (It's zero for every container.)
+
 ![](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/explanation_of_properties.png)
+
+After you filled every values as you wanted, press the **Save** button! Please keep it in mind that **until a refresh, the simulation scene won't change!**
+![](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/adding_new_pipe.png)
+
+I connected the container 1 and container 3 with the new pipe. Let's test it!
+Please make a double click on container with ID 1 and fill some fluid inside it! After a double click, a small window appears with two entries, the _Water level_ and the _Water temperature_. By default, both of them are zero. Lets set the water level to 70 meter and the water temperature to 30 degree! (I know that a 100 meter high container is very unrealistic, but the purpose of this simulation tool is not to simulate real environment but to test different control algorithms and equipment.) After we press the **Save** button and the **Refresh** button on the main screen, our container will show the new fluid level and the color symbolizes its temperature.
+
+To test it, we have to check the **Simulation** and the **Refresh** checkbox, and after that, we can press the **Refresh** button.

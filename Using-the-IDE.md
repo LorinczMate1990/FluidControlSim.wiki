@@ -49,3 +49,9 @@ I connected the container 1 and container 3 with the new pipe. Let's test it!
 Please make a double click on container with ID 1 and fill some fluid inside it! After a double click, a small window appears with two entries, the _Water level_ and the _Water temperature_. By default, both of them are zero. Lets set the water level to 70 meter and the water temperature to 30 degree! (I know that a 100 meter high container is very unrealistic, but the purpose of this simulation tool is not to simulate real environment but to test different control algorithms and equipment.) After we press the **Save** button and the **Refresh** button on the main screen, our container will show the new fluid level and the color symbolizes its temperature.
 
 To test it, we have to check the **Simulation** and the **Refresh** checkbox, and after that, we can press the **Refresh** button.
+
+![](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/simulation_and_refresh.png)
+
+* Pressing the **Refresh** button without checking any checkbox, a single refresh occurs. The client downloads every information from the server (the server started automatically), but the simulation scene doesn't change.
+* By pressing the **Refresh** button with Simulation checked, the simulation time is running 25 times by 0.01 second. (The simulator uses linear approximation in every time stepping. Stepping 25 times by 0.01 is more accurate than stepping once by 0.25 second.)
+* By pressing the **Refresh** button with Simulation and Refresh checked, the simulation is running continuously until you uncheck the Refresh checkbox.

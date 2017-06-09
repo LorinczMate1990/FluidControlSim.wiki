@@ -1,5 +1,7 @@
 In this wiki-page, there is a quick introduction into the usage of the IDE.
 
+The IDE displays a hybrid plan view - side view, where the shape and the fluid level of the containers are displayed from the side, but the pipes, connections and the topology is displayed from above.
+
 First, you have to install the Python 2.7 to use this program. Because it only uses standard Python libraries, you won't have to install any other prerequisite.
 
 After that, you have to download the source directory from GitHub and you have to run the _fluidsim_client.py_ script. This script starts the IDE and also starts a local server on port 8883. 
@@ -15,7 +17,7 @@ By clicking on it, the fallowing window will appear.
 
 ![Adding new window](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/adding_new_container.png)
 
-The **Max. water level** and **Area** will determine the max capacity and shape of the container. The **Baseheight** is currently ignored. 
+The **Max. water level** and **Area** will determine the max capacity and shape of the container. The **Baseheight** is currently ignored, but in the future, it will mean the distance between the bottom of the container and the ground.
 If the **Static container** checkbox is set, the fluid level won't change during simulation. The static containers can act as fluid source or sink. (Of course you can set the fluid level manually during the simulation.) 
 
 After you press the **Save** button, nothing visible will happen, but inside the simulation, the new container is existing. After pressing the button "Refresh", the newly created container will appear on the top left corner. You can move it by the mouse. 
@@ -28,3 +30,12 @@ After saving and **refreshing** the simulation, the modified container will appe
 
 For testing the active elements, you will need an other container. I put six containers on my simulation scene to demonstrate all active elements.
 ![](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/six_container_simulation.png)
+
+First, click on the **New Pipe** button. The fallowing window will appear:
+![](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/new_pipe.png)
+
+First, you have to select the two containers you would like to connect by the new pipe. For this, just click on the desired containers. (The order is not important in this case.) You will see red frame around the selected containers. After that, click on the Refresh button on the _Adding a new pipe_ window. You will see the IDs of the selected containers appearing after the **From:** and **To:** lines.
+
+After that, you have to specify the properties of this pipe. All of them are in meter. The Length and the Radius is the physical dimensions of the pipe. (The pipe is circular.) The height is the position of the center of the pipe from the floor. 
+The simulation can only work with horizontal pipes. (To model pipes with falling, you have to put a container between two pipes with different height.)
+The fallowing picture shows the meaning of the different parameters. Please keep in mind that **Baseheight** of containers is ignored yet. (It's zero for every container.)

@@ -84,3 +84,18 @@ The lower number is the _setpoint_. The upper number is the _actual performance_
 <p align="center">
   <img src="https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/diff_eq.gif" />
 </p>
+
+By default, alpha is 10 and beta is zero, but you can change it on the property window on Ramping parameters. The ramping parameters must be a two-element tuple, the first element is the alpha, and the second element is the beta.
+
+**BUG ALERT** You must not currently set alpha to zero!
+
+Now, you can test your pump like your pipe.
+
+## Adding and testing the new valve
+Pipes are simular to pumps, but they have different pictograph and instead of may pressure, you have to set the minimum and maximum radius for them. The actual radius will calculated from the permeability:
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/valve_radius.gif" />
+</p>
+
+The valve with given permeability will act as a pipe with the same parameters and the same radius.

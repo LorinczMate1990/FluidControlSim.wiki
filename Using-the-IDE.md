@@ -65,10 +65,22 @@ To test it, we have to check the **Simulation** and the **Refresh** checkbox, an
 * By pressing the **Refresh** button with Simulation and Refresh checked, the simulation is running continuously until you uncheck the Refresh checkbox.
 * By pressing the **Refresh** button only with Refresh checked, the client will reload the simulation scene as fast as it can, but it won't move the simulation time. It's useful when a third-party application handles the simulation time, but we would like to monitor its work.
 
-## Adding new pump
+## Adding and testing the new pump
 Addig a new pump is the same as adding a new pipe, but the order of selecting the containers is important and we have to set the **Max pressure**. 
 In the case of the pipe, the direction and the flow speed of the fluid are calculated from the fluid pressure difference on the two ends of the pipe. If you use a pump instead of a pipe, the pressure difference can be modified by the pump. The **Max pressure** is the maximum difference can caused by this pump. If the pump is completely turned off, it behaves the same way as a pipe.
 
 To test it, please create a pump between ID5 and ID7 with length 10, Height 0, Radius 0.2 and Max Pressure 1000. You will see the fallowing picture:
 
 ![](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/new_pump_created.png)
+
+The red triangle shows the direction of the pump and also it turns green when something (from a third-party application of from the client) turns it on. To turn the pump on, please double click on the pump icon!
+
+You will get 3 entry boxes, but the first one (Maximum pressure) is a readonly property, you can't save its change.
+The performance can be vary from -100 to 100 and the ramping parameter describes the characteristic of the pump.
+Please set the Performance to 100% and see what happens after you press the **Save** and the **Refresh** button **without checked Simulation and Refresh** checkbox!
+The lower number on the pictograph turns into 100 but the upper number remains zero.
+The lower number is the _setpoint_. The upper number is the _actual performance_. If you check the **Refresh** and the **Simulation** checkboxes and you press the **Refresh** button, you will see, how the actual performance reaches the setpoint. It's dynamic is described by the fallowing second order differential equation:
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/diff_eq.gif" />
+</p>

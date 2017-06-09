@@ -65,7 +65,7 @@ To test it, we have to check the **Simulation** and the **Refresh** checkbox, an
 * By pressing the **Refresh** button with Simulation and Refresh checked, the simulation is running continuously until you uncheck the Refresh checkbox.
 * By pressing the **Refresh** button only with Refresh checked, the client will reload the simulation scene as fast as it can, but it won't move the simulation time. It's useful when a third-party application handles the simulation time, but we would like to monitor its work.
 
-##Adding new pump
+## Adding new pump
 Addig a new pump is the same as adding a new pipe, but the order of selecting the containers is important and we have to set the **Max pressure**. 
 In the case of the pipe, the direction and the flow speed of the fluid are calculated from the fluid pressure difference on the two ends of the pipe. If you use a pump instead of a pipe, the pressure difference can be modified by the pump. The **Max pressure** is the maximum difference can caused by this pump. If the pump is completely turned off, it behaves the same way as a pipe.
 

@@ -25,3 +25,6 @@ The newly created container is empty but with double click, you can open a windo
 ![](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/edit_container.png)
 
 After saving and **refreshing** the simulation, the modified container will appear. On the graphical scene, you can see the water level and the temperature both by text and by shape/color.
+
+For testing the active elements, you will need an other container. I put six containers on my simulation scene to demonstrate all active elements.
+![](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/six_container_simulation.png)

@@ -11,7 +11,7 @@ On the fallowing picture, you can see the freshly opened client window.
 
 ![Blank IDE](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/blank_ide.png)
 
-#Adding new container
+# Adding new container
 
 On the upper part there is a menu bar with all functionalities.
 To start a new model, you have to add firstly a new container by clicking on the "New container" button.

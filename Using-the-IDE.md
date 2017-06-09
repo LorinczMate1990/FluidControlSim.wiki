@@ -11,6 +11,8 @@ On the fallowing picture, you can see the freshly opened client window.
 
 ![Blank IDE](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/blank_ide.png)
 
+#Adding new container
+
 On the upper part there is a menu bar with all functionalities.
 To start a new model, you have to add firstly a new container by clicking on the "New container" button.
 By clicking on it, the fallowing window will appear.
@@ -62,3 +64,11 @@ To test it, we have to check the **Simulation** and the **Refresh** checkbox, an
 * By pressing the **Refresh** button with Simulation checked, the simulation time is running 25 times by 0.01 second. (The simulator uses linear approximation in every time stepping. Stepping 25 times by 0.01 is more accurate than stepping once by 0.25 second.)
 * By pressing the **Refresh** button with Simulation and Refresh checked, the simulation is running continuously until you uncheck the Refresh checkbox.
 * By pressing the **Refresh** button only with Refresh checked, the client will reload the simulation scene as fast as it can, but it won't move the simulation time. It's useful when a third-party application handles the simulation time, but we would like to monitor its work.
+
+## Adding new pump
+Addig a new pump is the same as adding a new pipe, but the order of selecting the containers is important and we have to set the **Max pressure**. 
+In the case of the pipe, the direction and the flow speed of the fluid are calculated from the fluid pressure difference on the two ends of the pipe. If you use a pump instead of a pipe, the pressure difference can be modified by the pump. The **Max pressure** is the maximum difference can caused by this pump. If the pump is completely turned off, it behaves the same way as a pipe.
+
+To test it, please create a pump between ID5 and ID7 with length 10, Height 0, Radius 0.2 and Max Pressure 1000. You will see the fallowing picture:
+
+![](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/new_pump_created.png)

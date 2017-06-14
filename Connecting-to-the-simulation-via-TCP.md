@@ -17,3 +17,6 @@ The NetworkSimulatorFacade has a constructor and 17 public methods. The construc
 
 After you initialized your simulator instance, you can call its methods to reach and manipulate the simulation.
 
+## Methods of the simulator
+
+``` def addContainer(self, maxWaterLevel, area, static) ```

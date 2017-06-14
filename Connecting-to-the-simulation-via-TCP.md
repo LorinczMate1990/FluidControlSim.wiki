@@ -1,4 +1,4 @@
-After you created your model in the IDE, you can connect to it via TCP. (Currently, it's only possible from the localhost at the port 8883, but it's very easy to modify the connection parameters in the _fluidsim_client.py_ file. You have to modify the _server = fluidsim_server.Server("localhost", 8883, simulator)_ line.)
+[After](https://github.com/LorinczMate1990/FluidControlSim/wiki/Using-the-IDE) you created your model in the IDE, you can connect to it via TCP. (Currently, it's only possible from the localhost at the port 8883, but it's very easy to modify the connection parameters in the _fluidsim_client.py_ file. You have to modify the _server = fluidsim_server.Server("localhost", 8883, simulator)_ line.)
 
 If you write your control application in Python, you can use the NetworkSimulatorFacade class, which has everything to connect to or manipulate your model. If you use other platforms, you have to implement the JSON messages. 
 

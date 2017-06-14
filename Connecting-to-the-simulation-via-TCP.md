@@ -29,9 +29,17 @@ This function creates a pipe to connect two containers given by their IDs. (ID1 
 
 ![](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/explanation_of_properties.png)
 
+The function returns with the ID of the new pipe. (ID is an integer, every object in the simulation has a unique ID.)
+
 ``` def addValve(self, ID1, ID2, minRadius, maxRadius, length, height) ```
 This function is similar to _addPipe_, but it creates a valve between the two referred containers. To understand how pipes work in FluidControlSim, please check the [Using the IDE](https://github.com/LorinczMate1990/FluidControlSim/wiki/Using-the-IDE#adding-and-testing-the-new-valve) wikipage.
+
+The function returns with the ID of the new valve. (ID is an integer, every object in the simulation has a unique ID.)
 
 ``` def addPump(self, ID1, ID2, radius, length, height, maxPressure) ```
 This function is similar to _addPipe_, but it creates a pump between the two referred containers. To understand how pumps work in FluidControlSim, please check the [Using the IDE](https://github.com/LorinczMate1990/FluidControlSim/wiki/Using-the-IDE#adding-and-testing-the-new-pump) wikipage.
 
+The function returns with the ID of the new pump. (ID is an integer, every object in the simulation has a unique ID.)
+
+``` def setValveState(self, actuatorId, percent) ```
+Th

@@ -5,11 +5,13 @@
 If you write your control application in Python, you can use the NetworkSimulatorFacade class, which has everything to connect to or manipulate your model. If you use other platforms, you have to implement the JSON messages. 
 
 The NetworkSimulatorFacade has a constructor and 17 public methods. The constructor needs a socket which is connected to the running client. The fallowing code block shows te initialization of a NetworkSimulatorFacade.
-```
-IP = "localhost"
-port = 8883
-s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-s.connect((IP, port))
 
-simulator = NetworkSimulatorFacade(s)
-```
+   IP = "localhost"
+   port = 8883
+   s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+   s.connect((IP, port))
+
+   simulator = NetworkSimulatorFacade(s)
+
+After you initialized your simulator instance, you can call its methods to reach and manipulate the simulation.
+

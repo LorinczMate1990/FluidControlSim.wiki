@@ -47,4 +47,14 @@ The function returns with the ID of the new pump. (ID is an integer, every objec
 
 ``` def setValveState(self, actuatorId, percent) ```
 
-Th
+This function sets the setpoint of the given valve. (The valve must be given by its ID.) This only can change the setpoint, the real state will change according to its differential equitation.
+
+``` def openValve(self, actuatorId, percentPoint) ``` and ``` def closeValve(self, actuatorId, percentPoint) ``` 
+
+These functions are similar to _setValveState_, but they will increase or decrease the setpoint of the valve by percentPoint.
+
+``` setPumpPerformance(self, actuatorId, percent) ```, ``` incPumpPerformance(self, actuatorId, percent) ``` and ``` decPumpPerformance(self, actuatorId, percent) ```
+
+Like _setValveState_, these functions can set, increase or decease the setpoint of a pump.
+
+*This list is not complete yet.*

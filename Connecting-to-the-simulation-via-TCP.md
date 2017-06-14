@@ -30,4 +30,4 @@ This function creates a pipe to connect two containers given by their IDs. (ID1 
 ![](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/explanation_of_properties.png)
 
 ``` addValve(self, ID1, ID2, minRadius, maxRadius, length, height) ```
-This function is similar to _addPipe_, but it creates a valve between the two referred containers. To understand how pipes works in FluidControlSim, please check the [Using the IDE](https://github.com/LorinczMate1990/FluidControlSim/wiki/Using-the-IDE##adding-and-testing-the-new-pump).
+This function is similar to _addPipe_, but it creates a valve between the two referred containers. To understand how pipes works in FluidControlSim, please check the [Using the IDE](https://github.com/LorinczMate1990/FluidControlSim/wiki/Using-the-IDE#adding-and-testing-the-new-pump) wikipage.

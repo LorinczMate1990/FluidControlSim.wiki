@@ -20,11 +20,13 @@ After you initialized your simulator instance, you can call its methods to reach
 ## Methods of the simulator
 
 ``` def addContainer(self, maxWaterLevel, area, static) ```
+
 This function creates a container with the given maxWaterLevel (real) and area (real). Static can be True or False. If it's True, the fluid level in the container won't change during simulation. (It's useful for source or sink containers.)
 
 The function returns with the ID of the new container. (ID is an integer, every object in the simulation has a unique ID.)
 
 ``` def addPipe(self, ID1, ID2, radius, length, height) ```
+
 This function creates a pipe to connect two containers given by their IDs. (ID1 and ID2). The fallowing image explains the radius (float), length (float) and height (float):
 
 ![](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/explanation_of_properties.png)
@@ -32,14 +34,17 @@ This function creates a pipe to connect two containers given by their IDs. (ID1 
 The function returns with the ID of the new pipe. (ID is an integer, every object in the simulation has a unique ID.)
 
 ``` def addValve(self, ID1, ID2, minRadius, maxRadius, length, height) ```
+
 This function is similar to _addPipe_, but it creates a valve between the two referred containers. To understand how pipes work in FluidControlSim, please check the [Using the IDE](https://github.com/LorinczMate1990/FluidControlSim/wiki/Using-the-IDE#adding-and-testing-the-new-valve) wikipage.
 
 The function returns with the ID of the new valve. (ID is an integer, every object in the simulation has a unique ID.)
 
 ``` def addPump(self, ID1, ID2, radius, length, height, maxPressure) ```
+
 This function is similar to _addPipe_, but it creates a pump between the two referred containers. To understand how pumps work in FluidControlSim, please check the [Using the IDE](https://github.com/LorinczMate1990/FluidControlSim/wiki/Using-the-IDE#adding-and-testing-the-new-pump) wikipage.
 
 The function returns with the ID of the new pump. (ID is an integer, every object in the simulation has a unique ID.)
 
 ``` def setValveState(self, actuatorId, percent) ```
+
 Th

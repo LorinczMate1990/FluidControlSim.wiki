@@ -106,3 +106,13 @@ If you need faster simulation and don't need the graphical client, you can run t
 With this object, you can call all methods detailed in the previous section but your calls won't generate TCP packets, they will manipulate the scene inside your freshly created object. This can speed up the simulation, but you have to initialize your simulation scene inside your application.
 
 The DirectSyncronizedSimulatorFacade and NetworkSimulatorFacade are the descendant of the same class (AbstractSimulatorFacade), you can easily test your application with the graphical client via NetworkSimulatorFacade and you can switch it by DirectSyncronizedSimulatorFacade later.
+
+# Using other environments
+
+To connect to the simulator, you need to send and receive TCP stream. This wiki page won't describe the packets, but you can easily reproduce them by checking the _Commands.py_ and _SocketHandler.py_.
+
+_Commands.py_ contains a class for every packet, and every class has a _buildDict_ static function which generates a dict.
+
+_SocketHandler.py_ contains the _SocketHandler_ class which converts these dicts into string (```__dictToPacketString(self, d)```) and parses the stream into dicts (```__packetStringToDict```). As you can see, the packets are plain JSON strings started with '#' and ended with '!'.
+
+In the future, I will port the API into different platforms. My current targets are Rockwell RSLogix PLC-s.

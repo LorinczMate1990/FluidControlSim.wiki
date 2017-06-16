@@ -66,7 +66,7 @@ To test it, we have to check the **Simulation** and the **Refresh** checkbox, an
 * Pressing the **Refresh** button without checking any checkbox, a single refresh occurs. The client downloads every information from the server (the server started automatically), but the simulation scene doesn't change.
 * By pressing the **Refresh** button with Simulation checked, the simulation time is running 25 times by 0.01 second. (The simulator uses linear approximation in every time stepping. Stepping 25 times by 0.01 is more accurate than stepping once by 0.25 second.)
 * By pressing the **Refresh** button with Simulation and Refresh checked, the simulation is running continuously until you uncheck the Refresh checkbox.
-* By pressing the **Refresh** button only with Refresh checked, the client will reload the simulation scene as fast as it can, but it won't move the simulation time. It's useful when a third-party application handles the simulation time, but we would like to monitor its work. ([Connecting to the simulation via TCP](https://github.com/LorinczMate1990/FluidControlSim/wiki/Connecting-to-the-simulation-via-TCP))
+* By pressing the **Refresh** button only with Refresh checked, the client will reload the simulation scene as fast as it can, but it won't move the simulation time. It's useful when a third-party application handles the simulation time, but we would like to monitor its work. ([Connecting to the simulation via TCP](https://github.com/LorinczMate1990/FluidControlSim/wiki/Connecting-to-the-simulation))
 
 ## Adding and testing the new pump
 Addig a new pump is the same as adding a new pipe, but the order of selecting the containers is important and we have to set the **Max pressure**. 

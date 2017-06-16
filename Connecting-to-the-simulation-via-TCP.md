@@ -82,3 +82,15 @@ With the flow speed, it will calculate the fluid quantity which can flow through
 </p>
 
 If you increase _deltaT_, the simulation will be faster but also inaccurate because it won't fallow the change of the pressure conditions. The simulation will do the _deltaT_ steps _repeat_ times.
+
+``` getListOfIds(self) ```
+
+This function returns by a list containing every ID in the simulation.
+
+``` getContainersOfActiveElement(self, activeElementID) ```
+
+This function is useful when you want to discover the topology of the simulation. The input parameter is an ID of an active element (pipe, valve or pump) and it returns by a two-element tuple containing two container IDs. (Every active elements need two containers which are connected by the pump.)
+
+``` deleteFluidsimObject(self, objectID) ```
+
+This function deletes the object given by its objectID from the simulation. (If you remove a container, every active elements connected to it will be removed, too.)

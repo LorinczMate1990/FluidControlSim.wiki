@@ -57,4 +57,22 @@ These functions are similar to _setValveState_, but they will increase or decrea
 
 Like _setValveState_, these functions can set, increase or decease the setpoint of a pump.
 
-*This list is not complete yet.*
+``` getFluidsimObjectDescription(self, objectID) ```
+
+The simulation objects are the descendants of _FluidsimObject_ (fluidsim_core.py) and they have a _getDescription_ method which has to return by a dict. This dict can contain any relevant parameter of the object. The _getFluidsimObjectDescription_ method gives back this object. (For more details, you can check the fluidsim_core.py.)
+
+``` setContainerState(self, containerID, fluidTemperature, fluidLevel) ```
+
+This method can set the temperature and the fluid level of a container given by its ID. (It can modify static containers, too.)
+
+``` run(self, deltaT, repeat=1) ```
+
+This method can evaluate the simulation scene. For every active elements (pumps, pipes and valves) the simulation calculates the flow speed according to the current pressure conditions with the fallowing equitation:
+
+With the flow speed, it will calculate the fluid quantity which can flow through the pipe with the calculated speed during _dT_ seconds:
+
+<p align="center">
+   <img src="https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/flow_calculation.png"/>
+</p>
+
+After that, the 

@@ -69,10 +69,16 @@ This method can set the temperature and the fluid level of a container given by 
 
 This method can evaluate the simulation scene. For every active elements (pumps, pipes and valves) the simulation calculates the flow speed according to the current pressure conditions with the fallowing equitation:
 
+<p align="center">
+   <img src="https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/flow_speed_calculation.png"/>
+</p>
+
+Where _r_ is the radius of the pipe (valve can modify this value), _p_0_ and _p_1_ are the pressures in the two endpoint of the pipe (pumps can modify these values), _Eta_ is the viscosity and _l_ is the length of the pipe.
+
 With the flow speed, it will calculate the fluid quantity which can flow through the pipe with the calculated speed during _dT_ seconds:
 
 <p align="center">
    <img src="https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/flow_calculation.png"/>
 </p>
 
-After that, the 
+If you increase _deltaT_, the simulation will be faster but also inaccurate because it won't fallow the change of the pressure conditions. The simulation will do the _deltaT_ steps _repeat_ times.

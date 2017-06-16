@@ -11,7 +11,7 @@ On the fallowing picture, you can see the freshly opened client window.
 
 ![Blank IDE](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/blank_ide.png)
 
-#Adding new container
+# Adding new container
 
 On the upper part there is a menu bar with all functionalities.
 To start a new model, you have to add firstly a new container by clicking on the "New container" button.
@@ -33,11 +33,13 @@ After saving and **refreshing** the simulation, the modified container will appe
 # Adding active elements (pipe, valve, pump)
 
 For testing the active elements, you will need an other container. I put six containers on my simulation scene to demonstrate all active elements.
+
 ![](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/six_container_simulation.png)
 
 ## Adding new pipe
 
 First, click on the **New Pipe** button. The fallowing window will appear:
+
 ![](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/new_pipe.png)
 
 First, you have to select the two containers you would like to connect by the new pipe. For this, just click on the desired containers. (The order is not important in this case.) You will see red frame around the selected containers. After that, click on the Refresh button on the _Adding a new pipe_ window. You will see the IDs of the selected containers appearing after the **From:** and **To:** lines.
@@ -49,6 +51,7 @@ The fallowing picture shows the meaning of the different parameters. Please keep
 ![](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/explanation_of_properties.png)
 
 After you filled every values as you wanted, press the **Save** button! Please keep it in mind that **until a refresh, the simulation scene won't change!**
+
 ![](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/adding_new_pipe.png)
 
 I connected the container 1 and container 3 with the new pipe. Let's test it!
@@ -63,7 +66,7 @@ To test it, we have to check the **Simulation** and the **Refresh** checkbox, an
 * Pressing the **Refresh** button without checking any checkbox, a single refresh occurs. The client downloads every information from the server (the server started automatically), but the simulation scene doesn't change.
 * By pressing the **Refresh** button with Simulation checked, the simulation time is running 25 times by 0.01 second. (The simulator uses linear approximation in every time stepping. Stepping 25 times by 0.01 is more accurate than stepping once by 0.25 second.)
 * By pressing the **Refresh** button with Simulation and Refresh checked, the simulation is running continuously until you uncheck the Refresh checkbox.
-* By pressing the **Refresh** button only with Refresh checked, the client will reload the simulation scene as fast as it can, but it won't move the simulation time. It's useful when a third-party application handles the simulation time, but we would like to monitor its work.
+* By pressing the **Refresh** button only with Refresh checked, the client will reload the simulation scene as fast as it can, but it won't move the simulation time. It's useful when a third-party application handles the simulation time, but we would like to monitor its work. ([Connecting to the simulation via TCP](https://github.com/LorinczMate1990/FluidControlSim/wiki/Connecting-to-the-simulation-via-TCP))
 
 ## Adding and testing the new pump
 Addig a new pump is the same as adding a new pipe, but the order of selecting the containers is important and we have to set the **Max pressure**. 
@@ -84,3 +87,30 @@ The lower number is the _setpoint_. The upper number is the _actual performance_
 <p align="center">
   <img src="https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/diff_eq.gif" />
 </p>
+
+By default, alpha is 10 and beta is zero, but you can change it on the property window on Ramping parameters. The ramping parameters must be a two-element tuple, the first element is the alpha, and the second element is the beta.
+
+**BUG ALERT** You must not currently set alpha to zero!
+
+Now, you can test your pump like your pipe.
+
+## Adding and testing the new valve
+Pipes are simular to pumps, but they have different pictograph and instead of may pressure, you have to set the minimum and maximum radius for them. The actual radius will calculated from the permeability:
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/valve_radius.gif" />
+</p>
+
+The valve with given permeability will act as a pipe with the same parameters and the same radius.
+
+# Deleting items
+
+You can delete any container by selecting it and clicking on **Delete item** button. For delete an active element, you have to delete one of its endpoints.
+
+# Save and load the scene
+
+With the **Save** button, you can save your current scene in the current folder. The saved scene is stored in a file named _dump.txt_. Currently, you can't rename this file from the IDE. By pressing the **Load** button, the IDE will load the content of the _dump.txt_.
+
+# Logging
+
+Every log appears in the ./logs directory. The log files contain every gathered data with a timestamp, like fluid level, temperature or volume. They are stored in CSV format with header, so you can analyze them with Excel or a custom program.

@@ -1,0 +1,60 @@
+[After](https://github.com/LorinczMate1990/FluidControlSim/wiki/Using-the-IDE) you created your model in the IDE, you can connect to it via TCP. (Currently, it's only possible from the localhost at the port 8883, but it's very easy to modify the connection parameters in the _fluidsim_client.py_ file. You have to modify the _server = fluidsim_server.Server("localhost", 8883, simulator)_ line.)
+
+# Using the NetworkSimulatorFacade class
+
+If you write your control application in Python, you can use the NetworkSimulatorFacade class, which has everything to connect to or manipulate your model. If you use other platforms, you have to implement the JSON messages. 
+
+The NetworkSimulatorFacade has a constructor and 17 public methods. The constructor needs a socket which is connected to the running client. The fallowing code block shows te initialization of a NetworkSimulatorFacade.
+
+```
+   IP = "localhost"
+   port = 8883
+   s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+   s.connect((IP, port))
+
+   simulator = NetworkSimulatorFacade(s)
+```
+
+After you initialized your simulator instance, you can call its methods to reach and manipulate the simulation.
+
+## Methods of the simulator
+
+``` def addContainer(self, maxWaterLevel, area, static) ```
+
+This function creates a container with the given maxWaterLevel (real) and area (real). Static can be True or False. If it's True, the fluid level in the container won't change during simulation. (It's useful for source or sink containers.)
+
+The function returns with the ID of the new container. (ID is an integer, every object in the simulation has a unique ID.)
+
+``` def addPipe(self, ID1, ID2, radius, length, height) ```
+
+This function creates a pipe to connect two containers given by their IDs. (ID1 and ID2). The fallowing image explains the radius (float), length (float) and height (float):
+
+![](https://raw.githubusercontent.com/wiki/LorinczMate1990/FluidControlSim/explanation_of_properties.png)
+
+The function returns with the ID of the new pipe. (ID is an integer, every object in the simulation has a unique ID.)
+
+``` def addValve(self, ID1, ID2, minRadius, maxRadius, length, height) ```
+
+This function is similar to _addPipe_, but it creates a valve between the two referred containers. To understand how pipes work in FluidControlSim, please check the [Using the IDE](https://github.com/LorinczMate1990/FluidControlSim/wiki/Using-the-IDE#adding-and-testing-the-new-valve) wikipage.
+
+The function returns with the ID of the new valve. (ID is an integer, every object in the simulation has a unique ID.)
+
+``` def addPump(self, ID1, ID2, radius, length, height, maxPressure) ```
+
+This function is similar to _addPipe_, but it creates a pump between the two referred containers. To understand how pumps work in FluidControlSim, please check the [Using the IDE](https://github.com/LorinczMate1990/FluidControlSim/wiki/Using-the-IDE#adding-and-testing-the-new-pump) wikipage.
+
+The function returns with the ID of the new pump. (ID is an integer, every object in the simulation has a unique ID.)
+
+``` def setValveState(self, actuatorId, percent) ```
+
+This function sets the setpoint of the given valve. (The valve must be given by its ID.) This only can change the setpoint, the real state will change according to its differential equitation.
+
+``` def openValve(self, actuatorId, percentPoint) ``` and ``` def closeValve(self, actuatorId, percentPoint) ``` 
+
+These functions are similar to _setValveState_, but they will increase or decrease the setpoint of the valve by percentPoint.
+
+``` setPumpPerformance(self, actuatorId, percent) ```, ``` incPumpPerformance(self, actuatorId, percent) ``` and ``` decPumpPerformance(self, actuatorId, percent) ```
+
+Like _setValveState_, these functions can set, increase or decease the setpoint of a pump.
+
+*This list is not complete yet.*

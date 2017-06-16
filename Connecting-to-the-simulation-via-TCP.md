@@ -94,3 +94,15 @@ This function is useful when you want to discover the topology of the simulation
 ``` deleteFluidsimObject(self, objectID) ```
 
 This function deletes the object given by its objectID from the simulation. (If you remove a container, every active elements connected to it will be removed, too.)
+
+# Using the DirectSyncronizedSimulatorFacade class
+
+If you need faster simulation and don't need the graphical client, you can run the simulator without it. For this, you have to create an instance from DirectSyncronizedSimulatorFacade.
+
+```
+    simulator = DirectSyncronizedSimulatorFacade()
+```
+
+With this object, you can call all methods detailed in the previous section but your calls won't generate TCP packets, they will manipulate the scene inside your freshly created object. This can speed up the simulation, but you have to initialize your simulation scene inside your application.
+
+The DirectSyncronizedSimulatorFacade and NetworkSimulatorFacade are the descendant of the same class (AbstractSimulatorFacade), you can easily test your application with the graphical client via NetworkSimulatorFacade and you can switch it by DirectSyncronizedSimulatorFacade later.

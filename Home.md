@@ -1,5 +1,7 @@
 Welcome to the FluidControlSim wiki!
 
+If you are interested in this project, please, read [my future development plan.](https://github.com/LorinczMate1990/FluidControlSim/wiki/News:-Plans-for-the-future)
+
 The main goal of this project is to provide a simple, modular sandbox for testing different kind of industrial control algorithms or equipment.
 
 It contains a small core library which imitates the behavior of tanks, pipes, valves and pumps. The simulation is based on real models but they aren't validated so they can't be used to design reallife industrial applications.
